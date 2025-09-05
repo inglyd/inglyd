@@ -12,7 +12,7 @@
 
 ###
 
-<br>- 📚 Sou estudante de Análise e Desenvolvimento de Sistemas, mas antes da graduação já me aventurava por códigos.<br>- ⚡ Sou adepta ao aprendizado contínuo e persitência. <br>-🚀 Estou em transição de carreira e busco oportunidades para aplicar e expandir meus conhecimentos.</p>
+<br>- 📚 Sou estudante de Análise e Desenvolvimento de Sistemas, mas antes da graduação já me aventurava por códigos.<br>- ⚡ Sou adepta ao aprendizado contínuo e persitência. <br>-🚀 Busco oportunidades para aplicar e expandir meus conhecimentos.</p>
 
 ###
 
